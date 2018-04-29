@@ -52,8 +52,3 @@ Recipe that you'll be able to find in the list of recipe directly after having s
 ![](https://image.noelshack.com/fichiers/2018/18/1/1525040102-selection-039.png)
 
 ![](https://image.noelshack.com/fichiers/2018/18/1/1525040138-selection-040.png)
-
-
-## Lack of inspiration to cook a small dish with the remains of the refrigerator?
-
-Fridgee App will allow you to find in 3 clicks a cooking recipe with the remains of your fridge or your dusty closets. Sign in or sign up and enjoy our tools !
