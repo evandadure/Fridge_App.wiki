@@ -1,4 +1,5 @@
 ## You can find the script for the database on this gitHub : "_fridgee_database_script.sql_"
+_(https://github.com/evandadure/fridgeapp/blob/master/fridgee_database_script.sql)_
 
 Here is a Conceptual Data Model of our database : 
 
