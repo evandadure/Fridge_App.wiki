@@ -1,4 +1,4 @@
-### Welcome to the Fridgee App wiki!
+# Welcome to the Fridgee App wiki!
 
 
 ## Not the courage to go down to the local grocery store buy frozen food?
