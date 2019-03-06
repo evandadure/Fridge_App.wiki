@@ -8,7 +8,7 @@ Fridgee is an application that you provides you ideas of meals to do depending o
 
 When you access to the website you'll arrive to this page : 
 
-![](./pictures_wiki/main_1_welcome.png)
+![](https://github.com/evandadure/Fridge_App/blob/master/pictures_wiki/main_1_welcome.png)
 
 Then you'll find all the functionalites in the navbar at the top of the app
 
